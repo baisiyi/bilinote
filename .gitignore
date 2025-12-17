@@ -2,8 +2,7 @@
 config.env
 
 # 编译产物
-bilinote
-bilinote.exe
+cmd/bilinote/bilinote
 
 # IDE 配置
 .vscode/
