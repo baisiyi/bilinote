@@ -1,0 +1,13 @@
+.env
+config.env
+
+# 编译产物
+bilinote
+bilinote.exe
+
+# IDE 配置
+.vscode/
+.idea/
+
+# Mac 系统文件
+.DS_Store
