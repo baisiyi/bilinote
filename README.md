@@ -1,6 +1,6 @@
 # BiliNote (MVP)
 
-[![Go Report Card](https://goreportcard.com/badge/github.com/your-username/bilinote)](https://goreportcard.com/report/github.com/your-username/bilinote)
+[![Go Report Card](https://goreportcard.com/badge/github.com/baisiyi/bilinote)](https://goreportcard.com/report/github.com/baisiyi/bilinote)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 > **BiliNote** 是一个基于命令行的 AI Agent，旨在帮助开发者快速消化 Bilibili 上的技术教程。它不仅仅是总结，更是你的“AI 课代表”。
